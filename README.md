@@ -207,7 +207,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 |---|---|---|
 | [**broken-link-checker-cli**](https://github.com/asimcreative/broken-link-checker-cli) | Fast broken link checker CLI: crawl a website, find 404s, redirect chains and mixed content. Table, JSON, CSV or… |  |
 | [**cpanel-cron-recipes**](https://github.com/asimcreative/cpanel-cron-recipes) | Ready cron job scripts for cPanel and shared hosting: Laravel scheduler and queue worker without Supervisor,… | [Live ↗](https://asimcreative.github.io/cpanel-cron-recipes/) |
-| [**docker-laravel-stack**](https://github.com/asimcreative/docker-laravel-stack) | Production-ready Docker setup for Laravel 13: PHP-FPM 8.4, Nginx, MySQL, Redis, queue worker, scheduler, Mailpit and… |  |
+| [**docker-laravel-stack**](https://github.com/asimcreative/docker-laravel-stack) | Docker Compose stack for Laravel 12/13: PHP-FPM 8.4, Nginx, MySQL, Redis, queue worker, scheduler, Mailpit and… |  |
 | [**domain-dns-checker**](https://github.com/asimcreative/domain-dns-checker) | Zero-dependency DNS checker CLI: A, AAAA, CNAME, MX, TXT, NS, CAA, SOA, SPF, DMARC and DKIM checks, www vs apex… |  |
 | [**env-file-validator**](https://github.com/asimcreative/env-file-validator) | Validate .env files against .env.example or a JSON schema: missing keys, types, Laravel APP_KEY checks, production… |  |
 | [**github-repo-backup-script**](https://github.com/asimcreative/github-repo-backup-script) | Back up all GitHub repositories of a user or organization as incremental git mirrors or bundles, with wikis, issues,… |  |
@@ -229,7 +229,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 
 | Project | What it does | Demo |
 |---|---|---|
-| [**ai-coding-prompts**](https://github.com/asimcreative/ai-coding-prompts) | 144 battle-tested prompts and ready-to-copy CLAUDE.md, AGENTS.md and GEMINI.md templates for Claude Code, OpenAI… |  |
+| [**ai-coding-prompts**](https://github.com/asimcreative/ai-coding-prompts) | 144 prompts and ready-to-copy CLAUDE.md, AGENTS.md and GEMINI.md templates for Claude Code, OpenAI Codex, Gemini CLI… |  |
 | [**awesome-laravel-pakistan**](https://github.com/asimcreative/awesome-laravel-pakistan) | Curated list of Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job… |  |
 | [**clean-code-php**](https://github.com/asimcreative/clean-code-php) | Clean code principles for PHP 8.3: 61 practices with bad vs good examples on naming, functions, classes, SOLID,… |  |
 | [**freelancing-guide-pakistan**](https://github.com/asimcreative/freelancing-guide-pakistan) | Freelancing guide for Pakistani developers: niche, Upwork and Fiverr profiles, proposals, pricing, clients, payments… |  |
