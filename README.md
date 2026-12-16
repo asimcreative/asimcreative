@@ -148,6 +148,40 @@ final class AsimSaleem extends Engineer
 
 <p align="center"><sub>🔒 Most of my work is client work in private repositories. Case studies are on my <a href="https://www.asimsaleem.dev">portfolio</a>, and walkthroughs are available on request.</sub></p>
 
+<!-- ============================== ALL PROJECTS ============================== -->
+
+## 🗂️ More projects I've delivered
+
+**SaaS and business systems**
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **Store Manager** | Multi-channel e-commerce SaaS: Shopify, WooCommerce and Daraz from one dashboard | `React` `Node.js` `Shopify API` |
+| **Angels World** | School website and Student Management System for records, attendance and academics | `Laravel` `PHP` `MySQL` |
+
+**E-commerce stores**
+
+| Store | What it is | Stack |
+| :--- | :--- | :--- |
+| [**Babies World**](https://babiesworld.com.pk/) | Premium baby products store with multi-vendor support | `Shopify` `Custom Theme` |
+| [**Tinnies Pakistan**](https://tinnies.pk/) | Official store for baby strollers, car seats and infant care | `Shopify` `Payments` |
+| [**Farlin Pakistan**](https://farlin.pk/) | Official Farlin baby care store: feeding, hygiene and safety | `Shopify` `Product Catalog` |
+| **Pigeon Pakistan** | Official Pigeon store: feeding bottles, pacifiers and skincare | `Shopify` `SEO` |
+| [**Homeatic**](https://homeatic.pk/) | Home and appliances brand store with a smooth checkout | `Shopify` `Custom Theme` |
+| **Perfume Garden** | Premium fragrance store | `WooCommerce` `Branding` |
+| **Nathani Toys Shop** | Toy retail store with cart and payment gateway | `WooCommerce` `Payments` |
+
+**Websites and portals**
+
+| Website | What it is | Stack |
+| :--- | :--- | :--- |
+| **Masjid Shehzada** | Mosque website with prayer times, donations and events, plus the institution's portal | `WordPress` `Donations` |
+| [**Ilmoamal**](https://ilmoamal.com/) | Islamic learning platform for all ages | `WordPress` `LMS` |
+| **Knowledge Pakistan** | Educational portal for learning resources | `WordPress` `SEO` |
+| [**YourNet**](http://yournet.com.pk/) | ISP corporate website with packages, coverage and support | `WordPress` `Custom Development` |
+| **Ray Consultant** | Consulting firm website with team profiles and lead generation | `WordPress` `Elementor` |
+| **As-Sadiq** | Conversion-focused business website for lead generation | `WordPress` `Lead Generation` |
+
 <!-- ============================== SERVICES ============================== -->
 
 ## 💼 What I can build for you
@@ -185,13 +219,13 @@ final class AsimSaleem extends Engineer
 
 | Period | Role | Company |
 | :--- | :--- | :--- |
-| **2025 → now** | Technical Team Lead & Person Incharge, Pakistan team | SifuTutor |
-| **2024 → now** | IT Manager & Web Developer: 5 brand websites | BabiesWorld |
+| **2025 → now** | Technical Team Lead & Person Incharge, Pakistan team | [SifuTutor](https://sifututor.my/) |
+| **2024 → now** | IT Manager & Web Developer: 5 brand websites | [BabiesWorld · S.M. Abdullah](https://smabdullah.pk/) |
 | **2019 → now** | Founder & CEO: custom software, SaaS and IT services | [Aymeetech](https://aymeetech.com) |
-| **2024 → 2025** | Senior Backend Developer → Backend Team Lead | Brainiac Creation |
-| **2017 → now** | Intern → Junior → Senior Developer → Backend Lead → Technical Team Lead | IISOL (II Solutions) |
-| **2018 → now** | Senior Software Engineer (contract) | Yournet Internet Services |
-| **2017 → now** | Full Stack Developer & IT Consultant | Freelance: Upwork · Fiverr · Freelancer |
+| **2024 → 2025** | Senior Backend Developer → Backend Team Lead | [Brainiac Creation](https://www.brainiaccreation.com/) |
+| **2017 → now** | Intern → Junior → Senior Developer → Backend Lead → Technical Team Lead | [IISOL (II Solutions)](http://iisol.pk/) |
+| **2018 → now** | Senior Software Engineer (contract) | [Yournet](http://yournet.com.pk/) |
+| **2017 → now** | Full Stack Developer & IT Consultant | Freelance: [Upwork](https://www.upwork.com/freelancers/~01d9b50d11abe2ac4f) · [Fiverr](https://www.fiverr.com/asimcreative) · [Freelancer](https://www.freelancer.pk/u/aasimcreative) |
 
 <!-- ============================== TESTIMONIALS ============================== -->
 
