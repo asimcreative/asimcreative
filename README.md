@@ -184,6 +184,144 @@ final class AsimSaleem extends Engineer
 
 <!-- ============================== SERVICES ============================== -->
 
+<!-- OSS:START -->
+## 🌱 Open source
+
+<p>75 free, tested, MIT/GPL-licensed projects for developers, freelancers and store owners. Pick anything, star what helps you ⭐</p>
+
+<details open>
+<summary><b>🧩 Laravel & PHP packages</b> (9)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**laravel-api-response**](https://github.com/asimcreative/laravel-api-response) | One consistent JSON envelope for every Laravel API response: success, errors, validation, pagination, API Resources… |  |
+| [**laravel-cpanel-deploy**](https://github.com/asimcreative/laravel-cpanel-deploy) | Deploy Laravel 12/13 to cPanel shared hosting the right way: step-by-step guide, a safe deploy script with dry-run,… |  |
+| [**laravel-health-endpoint**](https://github.com/asimcreative/laravel-health-endpoint) | Health check endpoint for Laravel 12 and 13: database, cache, queue, storage, disk space and scheduler checks, JSON… |  |
+| [**laravel-maintenance-page**](https://github.com/asimcreative/laravel-maintenance-page) | Beautiful, accessible maintenance and error pages for Laravel 12 and 13: 503, 404, 419, 429, 500 and more,… |  |
+| [**laravel-otp**](https://github.com/asimcreative/laravel-otp) | Secure one-time passwords for Laravel 12 and 13: hashed codes, expiry, attempts, lockout, rate limiting, purposes,… |  |
+| [**laravel-pakistan-rules**](https://github.com/asimcreative/laravel-pakistan-rules) | Laravel validation rules and helpers for Pakistani data: CNIC, mobile numbers, IBAN, NTN and postal codes. English… |  |
+| [**laravel-settings-db**](https://github.com/asimcreative/laravel-settings-db) | Database-backed settings for Laravel 12 and 13: typed values, groups, encryption, single-query caching, helper,… |  |
+| [**laravel-whatsapp-link**](https://github.com/asimcreative/laravel-whatsapp-link) | WhatsApp click-to-chat links for Laravel: number normalisation, Urdu and emoji safe messages, templates, a Blade… |  |
+| [**php-invoice-number**](https://github.com/asimcreative/php-invoice-number) | Race-safe sequential invoice numbers for PHP and Laravel: custom formats, yearly, monthly or fiscal-year resets, and… |  |
+
+</details>
+
+<details open>
+<summary><b>🛒 WordPress, WooCommerce & Shopify</b> (10)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**bulk-image-optimizer**](https://github.com/asimcreative/bulk-image-optimizer) | Batch-compress and convert product and blog images before uploading to Shopify or WordPress: WebP/AVIF, resize… |  |
+| [**devfolio-block-theme**](https://github.com/asimcreative/devfolio-block-theme) | Devfolio: a free, fast WordPress block theme (FSE) for developer and freelancer portfolios. Dark/light styles,… |  |
+| [**shopify-csv-toolkit**](https://github.com/asimcreative/shopify-csv-toolkit) | CLI for Shopify product CSV chores: validate exports, bulk price updates with rounding and filters, store stats and… |  |
+| [**shopify-liquid-snippets**](https://github.com/asimcreative/shopify-liquid-snippets) | Copy-paste Shopify Online Store 2.0 snippets for COD-heavy stores: WhatsApp chat and order buttons, free-shipping… |  |
+| [**wa-chat-order**](https://github.com/asimcreative/wa-chat-order) | WA Chat & Order: free WordPress plugin with a floating WhatsApp chat button, multiple agents, business hours and… |  |
+| [**woo-min-max-quantity**](https://github.com/asimcreative/woo-min-max-quantity) | Min/max quantity and step rules for WooCommerce: per product, variation, category or store-wide, plus minimum and… |  |
+| [**woocommerce-pk-checkout**](https://github.com/asimcreative/woocommerce-pk-checkout) | WooCommerce checkout for Pakistani stores: province ordering, searchable city dropdown, mobile number validation and… |  |
+| [**wp-cleanup-toolkit**](https://github.com/asimcreative/wp-cleanup-toolkit) | WP Cleanup Toolkit: free WordPress plugin to remove head bloat, emojis, oEmbed, jQuery Migrate, query strings,… |  |
+| [**wp-hardening**](https://github.com/asimcreative/wp-hardening) | Lightweight WordPress hardening: XML-RPC off, user-enumeration blocking, security headers, file editor lock and… |  |
+| [**wp-maintenance-mode-lite**](https://github.com/asimcreative/wp-maintenance-mode-lite) | Lightweight WordPress maintenance mode and coming soon plugin: proper 503 with Retry-After, countdown, secret bypass… |  |
+
+</details>
+
+<details>
+<summary><b>🧭 Chrome extensions</b> (7)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**copy-as-markdown-extension**](https://github.com/asimcreative/copy-as-markdown-extension) | Copy as Markdown: Chrome extension to copy page links, selections, tables, images and all tabs as clean Markdown.… |  |
+| [**page-word-counter**](https://github.com/asimcreative/page-word-counter) | Page Word Counter: Chrome extension that counts words, sentences, reading time, readability and top keywords on any… |  |
+| [**pk-test-data-filler**](https://github.com/asimcreative/pk-test-data-filler) | Chrome extension for developers and QA: fill web forms with realistic fake Pakistani test data (names, CNIC, mobile,… |  |
+| [**seo-inspector-extension**](https://github.com/asimcreative/seo-inspector-extension) | SEO Inspector: a privacy-first Chrome extension that audits meta tags, headings, images, links, Open Graph and… |  |
+| [**tab-session-saver**](https://github.com/asimcreative/tab-session-saver) | Tab Session Saver: Chrome extension to save, search and restore tab sessions with pinned tabs and tab groups.… |  |
+| [**tech-stack-peek**](https://github.com/asimcreative/tech-stack-peek) | Tech Stack Peek: a Chrome extension that detects the CMS, frameworks, libraries and analytics a website uses.… |  |
+| [**whatsapp-quick-chat**](https://github.com/asimcreative/whatsapp-quick-chat) | Chrome extension: open a WhatsApp chat with any number without saving the contact. Right-click a number, message… |  |
+
+</details>
+
+<details>
+<summary><b>🛠️ Free online tools & JS libraries</b> (17)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**color-palette-generator**](https://github.com/asimcreative/color-palette-generator) | Free color palette generator: harmonies, Tailwind-style 50-950 shades, WCAG contrast checker, export to CSS… | [Live ↗](https://asimcreative.github.io/color-palette-generator/) |
+| [**cookie-consent-lite**](https://github.com/asimcreative/cookie-consent-lite) | Lightweight cookie consent banner in 6.3 kB: categories, preferences dialog, script blocking until consent,… | [Live ↗](https://asimcreative.github.io/cookie-consent-lite/) |
+| [**countdown-timer-widget**](https://github.com/asimcreative/countdown-timer-widget) | Lightweight countdown timer widget in 5 kB: time zones with DST, evergreen timers, compact or full display,… | [Live ↗](https://asimcreative.github.io/countdown-timer-widget/) |
+| [**csv-json-converter**](https://github.com/asimcreative/csv-json-converter) | Free online CSV to JSON and JSON to CSV converter: auto delimiter detection, nested JSON flattening, type detection,… | [Live ↗](https://asimcreative.github.io/csv-json-converter/) |
+| [**favicon-generator**](https://github.com/asimcreative/favicon-generator) | Free favicon generator: make favicon.ico, PNG icons, apple-touch-icon and web manifest from text, emoji or an image.… | [Live ↗](https://asimcreative.github.io/favicon-generator/) |
+| [**github-profile-readme-generator**](https://github.com/asimcreative/github-profile-readme-generator) | Free GitHub profile README generator: pick sections, badges, stats and skill icons, preview live and copy the… | [Live ↗](https://asimcreative.github.io/github-profile-readme-generator/) |
+| [**json-formatter-tool**](https://github.com/asimcreative/json-formatter-tool) | Free online JSON formatter, validator and viewer: clear error messages with line numbers, tree view, minify, sort… | [Live ↗](https://asimcreative.github.io/json-formatter-tool/) |
+| [**markdown-editor-live**](https://github.com/asimcreative/markdown-editor-live) | Free online Markdown editor with live preview: tables, task lists, scroll sync, word count, autosave, and HTML… | [Live ↗](https://asimcreative.github.io/markdown-editor-live/) |
+| [**mysql-dump-anonymizer**](https://github.com/asimcreative/mysql-dump-anonymizer) | Anonymize MySQL dumps for safe local development: replace emails, names, phones and addresses with realistic fake… |  |
+| [**nextjs-dev-portfolio**](https://github.com/asimcreative/nextjs-dev-portfolio) | Free Next.js 16 developer portfolio template: edit one file, deploy anywhere as a static site. Dark/light theme,… | [Live ↗](https://asimcreative.github.io/nextjs-dev-portfolio/) |
+| [**pakistan-cities**](https://github.com/asimcreative/pakistan-cities) | Pakistan provinces and cities as JSON, CSV and MySQL, with Urdu names, a Laravel seeder and a dependent-dropdown… | [Live ↗](https://asimcreative.github.io/pakistan-cities/examples/dropdown.html) |
+| [**pakistan-validators**](https://github.com/asimcreative/pakistan-validators) | Zero-dependency TypeScript validators for Pakistani data: CNIC, mobile numbers, IBAN, NTN and postal codes. Works in… |  |
+| [**password-generator**](https://github.com/asimcreative/password-generator) | Secure password and passphrase generator: unbiased crypto randomness, exact entropy, bulk generation, clipboard… | [Live ↗](https://asimcreative.github.io/password-generator/) |
+| [**pk-dev-toolkit**](https://github.com/asimcreative/pk-dev-toolkit) | Pakistan Developer Toolkit: free online CNIC validator, mobile number formatter, IBAN checker, rupee amount in words… | [Live ↗](https://asimcreative.github.io/pk-dev-toolkit/) |
+| [**pkr-amount**](https://github.com/asimcreative/pkr-amount) | Format Pakistani Rupee amounts for invoices and cheques: 1,23,45,678.50 grouping, Lac/Crore short form and amount in… |  |
+| [**seo-meta-preview**](https://github.com/asimcreative/seo-meta-preview) | Free SEO and social preview tool: see how your page looks on Google, Facebook, LinkedIn, X and WhatsApp, and copy… | [Live ↗](https://asimcreative.github.io/seo-meta-preview/) |
+| [**tiny-toast**](https://github.com/asimcreative/tiny-toast) | Tiny, accessible toast notifications in 5.5 kB: promise toasts, 6 positions, swipe to dismiss, stacking, pause on… | [Live ↗](https://asimcreative.github.io/tiny-toast/) |
+
+</details>
+
+<details>
+<summary><b>🎨 Templates & UI kits</b> (9)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**404-pages-collection**](https://github.com/asimcreative/404-pages-collection) | 12 free creative 404 error page templates in HTML and CSS: glitch, space, terminal, retro game, Urdu bilingual and… | [Live ↗](https://asimcreative.github.io/404-pages-collection/) |
+| [**admin-dashboard-template**](https://github.com/asimcreative/admin-dashboard-template) | Free admin dashboard template in pure HTML, CSS and JS: 9 pages with charts, orders, products, invoices, settings,… | [Live ↗](https://asimcreative.github.io/admin-dashboard-template/) |
+| [**css-ui-components**](https://github.com/asimcreative/css-ui-components) | 30 free CSS UI components with live gallery: buttons, modals, toasts, tabs, navbar, forms, cards, timeline and more.… | [Live ↗](https://asimcreative.github.io/css-ui-components/) |
+| [**html-invoice-template**](https://github.com/asimcreative/html-invoice-template) | Clean, printable HTML/CSS invoice template (A4 and Letter) filled from JSON, with exact money maths and PKR/USD… | [Live ↗](https://asimcreative.github.io/html-invoice-template/) |
+| [**landing-page-templates**](https://github.com/asimcreative/landing-page-templates) | 6 free responsive landing page templates in pure HTML, CSS and JS: agency, SaaS, portfolio, restaurant, product… | [Live ↗](https://asimcreative.github.io/landing-page-templates/) |
+| [**login-pages-collection**](https://github.com/asimcreative/login-pages-collection) | 12 free login and auth page templates in HTML, CSS and JS: login, register, forgot password, OTP, magic link, 2FA,… | [Live ↗](https://asimcreative.github.io/login-pages-collection/) |
+| [**pricing-tables-collection**](https://github.com/asimcreative/pricing-tables-collection) | 10 free responsive pricing table templates in HTML and CSS: monthly/yearly toggle, PKR/USD switch, feature… | [Live ↗](https://asimcreative.github.io/pricing-tables-collection/) |
+| [**responsive-email-templates**](https://github.com/asimcreative/responsive-email-templates) | 10 free responsive HTML email templates for e-commerce: order confirmation, shipping, COD, invoice, welcome,… | [Live ↗](https://asimcreative.github.io/responsive-email-templates/) |
+| [**resume-cv-template**](https://github.com/asimcreative/resume-cv-template) | Free resume/CV template: 3 ATS-friendly designs filled from one resume.json, prints to one A4 or Letter page, dark… | [Live ↗](https://asimcreative.github.io/resume-cv-template/) |
+
+</details>
+
+<details>
+<summary><b>⚙️ DevOps & CLI tools</b> (10)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**broken-link-checker-cli**](https://github.com/asimcreative/broken-link-checker-cli) | Fast broken link checker CLI: crawl a website, find 404s, redirect chains and mixed content. Table, JSON, CSV or… |  |
+| [**docker-laravel-stack**](https://github.com/asimcreative/docker-laravel-stack) | Production-ready Docker setup for Laravel 13: PHP-FPM 8.4, Nginx, MySQL, Redis, queue worker, scheduler, Mailpit and… |  |
+| [**env-file-validator**](https://github.com/asimcreative/env-file-validator) | Validate .env files against .env.example or a JSON schema: missing keys, types, Laravel APP_KEY checks, production… |  |
+| [**mysql-backup-rotate**](https://github.com/asimcreative/mysql-backup-rotate) | Dependable MySQL/MariaDB backups for cPanel and VPS cron: safe credentials, gzip, checksums, daily/weekly/monthly… |  |
+| [**nginx-log-analyzer**](https://github.com/asimcreative/nginx-log-analyzer) | Nginx and Apache access log analyzer CLI: top URLs, IPs, status codes, slow requests, bots, 404s and suspicious… |  |
+| [**server-health-report**](https://github.com/asimcreative/server-health-report) | Server health report for Linux in one Bash script: CPU, memory, disk, inodes, services, SSL expiry and pending… |  |
+| [**site-uptime-monitor**](https://github.com/asimcreative/site-uptime-monitor) | Zero-dependency website uptime monitor for cron or watch mode: keyword checks, retries, and DOWN/RECOVERED alerts to… |  |
+| [**sitemap-generator-cli**](https://github.com/asimcreative/sitemap-generator-cli) | XML sitemap generator CLI: crawl your site and build a valid sitemap.xml that respects robots.txt, noindex and… |  |
+| [**ssl-expiry-checker**](https://github.com/asimcreative/ssl-expiry-checker) | Check SSL/TLS certificates for many domains and get warned before they expire: days left, hostname match, chain… |  |
+| [**ubuntu-laravel-server-setup**](https://github.com/asimcreative/ubuntu-laravel-server-setup) | One-command Ubuntu 24.04 server setup for Laravel: Nginx, PHP 8.4, MySQL, Redis, Supervisor, Certbot SSL, UFW,… |  |
+
+</details>
+
+<details>
+<summary><b>📚 Guides & cheat sheets</b> (13)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**ai-coding-prompts**](https://github.com/asimcreative/ai-coding-prompts) | 144 battle-tested prompts and ready-to-copy project instruction templates for coding assistants: features,… |  |
+| [**freelancing-guide-pakistan**](https://github.com/asimcreative/freelancing-guide-pakistan) | Freelancing guide for Pakistani developers: niche, Upwork and Fiverr profiles, proposals, pricing, clients, payments… |  |
+| [**git-guide-roman-urdu**](https://github.com/asimcreative/git-guide-roman-urdu) | Complete Git guide in Roman Urdu: 15 chapters from basics to rebase, stash, tags, GitHub and team workflows, with a… |  |
+| [**http-status-codes-guide**](https://github.com/asimcreative/http-status-codes-guide) | Every HTTP status code explained: meaning, when to use it, REST advice, Laravel and PHP notes, examples and RFC… | [Live ↗](https://asimcreative.github.io/http-status-codes-guide/) |
+| [**javascript-interview-guide**](https://github.com/asimcreative/javascript-interview-guide) | JavaScript interview questions and answers: 108 questions on closures, this, prototypes, event loop, promises,… |  |
+| [**laravel-artisan-cheatsheet**](https://github.com/asimcreative/laravel-artisan-cheatsheet) | Searchable Laravel Artisan cheat sheet: all 123 built-in commands of Laravel 13 with options and 181 tested… | [Live ↗](https://asimcreative.github.io/laravel-artisan-cheatsheet/) |
+| [**laravel-best-practices**](https://github.com/asimcreative/laravel-best-practices) | Laravel best practices for Laravel 12 and 13: 74 practical rules with bad vs good code examples across architecture,… |  |
+| [**laravel-interview-guide**](https://github.com/asimcreative/laravel-interview-guide) | 121 Laravel and PHP interview questions with concise answers and code, from junior to lead level: PHP 8, Eloquent,… |  |
+| [**mysql-cheatsheet**](https://github.com/asimcreative/mysql-cheatsheet) | Searchable MySQL 8 cheat sheet: 142 tested queries for joins, indexes, JSON, window functions, CTEs, EXPLAIN, users,… | [Live ↗](https://asimcreative.github.io/mysql-cheatsheet/) |
+| [**php-8-cheatsheet**](https://github.com/asimcreative/php-8-cheatsheet) | Searchable PHP 8 cheat sheet: 128 entries covering PHP 8.0 to 8.4 features, enums, readonly, match, attributes,… | [Live ↗](https://asimcreative.github.io/php-8-cheatsheet/) |
+| [**react-interview-guide**](https://github.com/asimcreative/react-interview-guide) | React interview questions and answers for React 19: 92 questions on hooks, rendering, Server Components, Suspense,… |  |
+| [**rest-api-design-guide**](https://github.com/asimcreative/rest-api-design-guide) | REST API design guide: naming, status codes, pagination, errors, versioning, auth, rate limits, idempotency,… |  |
+| [**vscode-laravel-snippets**](https://github.com/asimcreative/vscode-laravel-snippets) | VS Code snippets for Laravel 13: Eloquent, routes, migrations, Blade, Livewire, tests and more. Type less, ship faster. |  |
+
+</details>
+
+<!-- OSS:END -->
+
 ## 💼 What I can build for you
 
 | | |
