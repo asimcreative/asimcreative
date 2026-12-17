@@ -55,6 +55,18 @@ I care about systems the next developer can maintain: tests, clear boundaries an
       <code>PHP</code> <code>CodeIgniter</code> <code>Laravel + Filament</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏭 SMA ERP</h3>
+      <p>Production ERP for <b>S M Abdullah &amp; Co.</b>, a retail and wholesale business with about 20 branches and 600 employees. Built one tested module at a time: products, roles and branch access, audit history, chart of accounts, purchasing and a stock ledger.</p>
+      <code>Laravel 13</code> <code>PostgreSQL</code> <code>Vue 3</code> <code>TypeScript</code> <code>Pest</code> <code>Playwright</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Angels World</h3>
+      <p>School website plus a custom Student Management System that moved student records, attendance and academic operations off paper registers. Delivered end to end through Aymeetech.</p>
+      <code>Laravel</code> <code>PHP</code> <code>MySQL</code>
+    </td>
+  </tr>
 </table>
 
 <p align="center"><sub>🔒 Most client work lives in private repositories. Case studies are on my <a href="https://www.asimsaleem.dev">portfolio</a>, and walkthroughs are available on request.</sub></p>
@@ -307,6 +319,8 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 
 > *"His strategic vision, exceptional communication, and dedication to mentoring fostered a collaborative and high-performing team environment."*
 > **Shaikh Mubashir**, MERN Stack Developer
+
+<sub>From my <a href="https://www.linkedin.com/in/asimcreative/details/recommendations/">LinkedIn recommendations</a>.</sub>
 
 ---
 
