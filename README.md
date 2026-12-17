@@ -83,7 +83,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | [**laravel-otp**](https://github.com/asimcreative/laravel-otp) | One-time passwords for Laravel: hashed codes, expiry, rate limits and lockout |
 | [**laravel-urdu-slug**](https://github.com/asimcreative/laravel-urdu-slug) | Readable URL slugs from Urdu and Roman Urdu text |
 | [**woo-cod-otp-pattern-guide**](https://github.com/asimcreative/woo-cod-otp-pattern-guide) | Cutting fake cash-on-delivery orders in WooCommerce with phone OTP: guide plus a working plugin |
-| [**qr-code-generator**](https://github.com/asimcreative/qr-code-generator) · [demo](https://asimcreative.github.io/qr-code-generator/) | QR encoder written from scratch and tested against ISO reference matrices |
+| [**qr-code-generator**](https://github.com/asimcreative/qr-code-generator) · [demo](https://asimcreative.github.io/qr-code-generator/) | QR encoder written from scratch and tested module by module against reference symbols |
 | [**mysql-cheatsheet**](https://github.com/asimcreative/mysql-cheatsheet) · [demo](https://asimcreative.github.io/mysql-cheatsheet/) | MySQL 8 cheat sheet where every example was checked against a live server |
 | [**admin-dashboard-template**](https://github.com/asimcreative/admin-dashboard-template) · [demo](https://asimcreative.github.io/admin-dashboard-template/) | Accessible, dependency-free admin dashboard template |
 | [**ubuntu-laravel-server-setup**](https://github.com/asimcreative/ubuntu-laravel-server-setup) | One script to prepare an Ubuntu server for Laravel: Nginx, PHP, MySQL, SSL, firewall and safe SSH |
