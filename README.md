@@ -71,7 +71,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 
 <p align="center"><sub>🔒 Most client work lives in private repositories. Case studies are on my <a href="https://www.asimsaleem.dev">portfolio</a>, and walkthroughs are available on request.</sub></p>
 
-**Other sites I've built:** [Ilmoamal](https://ilmoamal.com/) (Islamic learning platform, WordPress) · [YourNet](http://yournet.com.pk/) (ISP website, WordPress)
+**Other sites I've built:** [Ilmoamal](https://ilmoamal.org.pk/) (Islamic learning platform, WordPress) · [YourNet](http://yournet.com.pk/) (ISP website, WordPress)
 
 <!-- OSS:START -->
 ## 🌱 Open source
