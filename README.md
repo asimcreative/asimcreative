@@ -298,7 +298,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | Oct 2025 | Technical Team Lead, Pakistan team | [SifuTutor](https://sifututor.my/) | Full-time |
 | Dec 2024 | IT Manager & Web Developer, five brand stores | [S.M. Abdullah / BabiesWorld](https://smabdullah.pk/) | Contract |
 | Dec 2019 | Founder & CEO | [Aymeetech](https://aymeetech.com) | Own company |
-| May 2024 | Technical Team Lead | IISOL (II Solutions) | Part-time |
+| May 2024 | Technical Team Lead | [IISOL (II Solutions)](https://iisol.info/) | Part-time |
 | Sep 2018 | Senior Software Engineer | [Yournet](http://yournet.com.pk/) | Contract |
 | Aug 2017 | Full Stack Developer | Freelance: [Upwork](https://www.upwork.com/freelancers/~01d9b50d11abe2ac4f) · [Fiverr](https://www.fiverr.com/asimcreative) | Freelance |
 
@@ -307,7 +307,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | Period | Role | Where |
 | :--- | :--- | :--- |
 | 2024 – 2025 | Senior Backend Developer → Backend Team Lead | [Brainiac Creation](https://www.brainiaccreation.com/) |
-| 2017 – 2024 | Intern → Junior → Senior Developer → Backend Team Lead | IISOL (II Solutions) |
+| 2017 – 2024 | Intern → Junior → Senior Developer → Backend Team Lead | [IISOL (II Solutions)](https://iisol.info/) |
 
 ## 💬 What people say
 
