@@ -76,10 +76,11 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 <!-- OSS:START -->
 ## 🌱 Open source
 
-120 free packages, plugins, tools, templates and guides. A few to start with:
+121 free packages, plugins, tools, templates and guides. A few to start with:
 
 | Project | What it is |
 |---|---|
+| [**web-dev-skills**](https://github.com/asimcreative/web-dev-skills) · [demo](https://asimcreative.github.io/web-dev-skills/) | 410 agent skills that guide coding agents through real Laravel, WordPress, Shopify, server and SEO work, with a searchable site |
 | [**laravel-otp**](https://github.com/asimcreative/laravel-otp) | One-time passwords for Laravel: hashed codes, expiry, rate limits and lockout |
 | [**laravel-urdu-slug**](https://github.com/asimcreative/laravel-urdu-slug) | Readable URL slugs from Urdu and Roman Urdu text |
 | [**woo-cod-otp-pattern-guide**](https://github.com/asimcreative/woo-cod-otp-pattern-guide) | Cutting fake cash-on-delivery orders in WooCommerce with phone OTP: guide plus a working plugin |
@@ -238,7 +239,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 </details>
 
 <details>
-<summary><b>📚 Guides & cheat sheets</b> (22)</summary>
+<summary><b>📚 Guides & cheat sheets</b> (23)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -263,6 +264,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | [**system-design-for-php-developers**](https://github.com/asimcreative/system-design-for-php-developers) | System design guide for PHP and Laravel developers |  |
 | [**vscode-laravel-snippets**](https://github.com/asimcreative/vscode-laravel-snippets) | VS Code snippets for Laravel 13: Eloquent, Blade, Livewire |  |
 | [**web-dev-roadmap-pakistan**](https://github.com/asimcreative/web-dev-roadmap-pakistan) | Web developer roadmap for Pakistan with free resources | [Live ↗](https://asimcreative.github.io/web-dev-roadmap-pakistan/) |
+| [**web-dev-skills**](https://github.com/asimcreative/web-dev-skills) | 410 agent skills for web devs: Laravel, WordPress, Shopify, SEO | [Live ↗](https://asimcreative.github.io/web-dev-skills/) |
 | [**wordpress-developer-handbook**](https://github.com/asimcreative/wordpress-developer-handbook) | Practical WordPress developer handbook: hooks, blocks, REST API |  |
 
 </details>
