@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.asimsaleem.dev"><img src="https://img.shields.io/badge/Portfolio-asimsaleem.dev-00a67d?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/asimcreative"><img src="https://img.shields.io/badge/LinkedIn-asimcreative-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://dev.to/asimcreative"><img src="https://img.shields.io/badge/dev.to-asimcreative-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to" /></a>
   <a href="mailto:info@asimsaleem.dev"><img src="https://img.shields.io/badge/Email-info%40asimsaleem.dev-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://aymeetech.com"><img src="https://img.shields.io/badge/Company-Aymeetech-030807?style=flat-square" alt="Aymeetech" /></a>
   <a href="https://www.upwork.com/freelancers/~01d9b50d11abe2ac4f"><img src="https://img.shields.io/badge/Upwork-hire%20me-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork" /></a>
@@ -328,5 +329,5 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 
 <p align="center">
   <b>Have a product to build, a system to fix or a team to level up?</b><br/>
-  <a href="https://www.asimsaleem.dev">Portfolio</a> · <a href="mailto:info@asimsaleem.dev">Email</a> · <a href="https://www.linkedin.com/in/asimcreative">LinkedIn</a>
+  <a href="https://www.asimsaleem.dev">Portfolio</a> · <a href="mailto:info@asimsaleem.dev">Email</a> · <a href="https://www.linkedin.com/in/asimcreative">LinkedIn</a> · <a href="https://dev.to/asimcreative">dev.to</a>
 </p>
