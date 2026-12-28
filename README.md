@@ -210,7 +210,6 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | [**restaurant-menu-qr-template**](https://github.com/asimcreative/restaurant-menu-qr-template) | Mobile-first QR restaurant menu with WhatsApp ordering, Urdu RTL | [Live ↗](https://asimcreative.github.io/restaurant-menu-qr-template/) |
 | [**resume-cv-template**](https://github.com/asimcreative/resume-cv-template) | Free ATS-friendly resume/CV template filled from one JSON file | [Live ↗](https://asimcreative.github.io/resume-cv-template/) |
 | [**school-management-ui-template**](https://github.com/asimcreative/school-management-ui-template) | Free school management admin UI template with fee vouchers | [Live ↗](https://asimcreative.github.io/school-management-ui-template/) |
-| [**tailwind-components-collection**](https://github.com/asimcreative/tailwind-components-collection) | 45 free Tailwind CSS 4 components in plain HTML, dark mode | [Live ↗](https://asimcreative.github.io/tailwind-components-collection/) |
 
 </details>
 
