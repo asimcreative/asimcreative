@@ -77,7 +77,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 <!-- OSS:START -->
 ## 🌱 Open source
 
-121 free packages, plugins, tools, templates and guides. A few to start with:
+131 free packages, plugins, tools, templates and guides. A few to start with:
 
 | Project | What it is |
 |---|---|
@@ -163,7 +163,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 </details>
 
 <details>
-<summary><b>🛠️ Free online tools & JS libraries</b> (20)</summary>
+<summary><b>🛠️ Free online tools & JS libraries</b> (21)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -172,6 +172,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | [**countdown-timer-widget**](https://github.com/asimcreative/countdown-timer-widget) | 5 kB countdown timer widget with time zones and evergreen timers | [Live ↗](https://asimcreative.github.io/countdown-timer-widget/) |
 | [**csv-json-converter**](https://github.com/asimcreative/csv-json-converter) | Free CSV to JSON and JSON to CSV converter that runs in your browser | [Live ↗](https://asimcreative.github.io/csv-json-converter/) |
 | [**favicon-generator**](https://github.com/asimcreative/favicon-generator) | Free favicon generator: ICO, PNG icons and web manifest in-browser | [Live ↗](https://asimcreative.github.io/favicon-generator/) |
+| [**first-contribution-urdu**](https://github.com/asimcreative/first-contribution-urdu) | Make your first GitHub pull request, a step-by-step guide in Urdu | [Live ↗](https://asimcreative.github.io/first-contribution-urdu/) |
 | [**form-validator-lite**](https://github.com/asimcreative/form-validator-lite) | Dependency-free form validation with Pakistani CNIC and mobile rules | [Live ↗](https://asimcreative.github.io/form-validator-lite/) |
 | [**github-profile-readme-generator**](https://github.com/asimcreative/github-profile-readme-generator) | Free GitHub profile README generator with live preview | [Live ↗](https://asimcreative.github.io/github-profile-readme-generator/) |
 | [**image-to-base64**](https://github.com/asimcreative/image-to-base64) | Free image to Base64 converter and decoder, nothing is uploaded | [Live ↗](https://asimcreative.github.io/image-to-base64/) |
@@ -191,7 +192,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 </details>
 
 <details>
-<summary><b>🎨 Templates & UI kits</b> (16)</summary>
+<summary><b>🎨 Templates & UI kits</b> (15)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -239,7 +240,7 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 </details>
 
 <details>
-<summary><b>📚 Guides & cheat sheets</b> (23)</summary>
+<summary><b>📚 Guides & cheat sheets</b> (22)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -264,8 +265,26 @@ I care about systems the next developer can maintain: tests, clear boundaries an
 | [**system-design-for-php-developers**](https://github.com/asimcreative/system-design-for-php-developers) | System design guide for PHP and Laravel developers |  |
 | [**vscode-laravel-snippets**](https://github.com/asimcreative/vscode-laravel-snippets) | VS Code snippets for Laravel 13: Eloquent, Blade, Livewire |  |
 | [**web-dev-roadmap-pakistan**](https://github.com/asimcreative/web-dev-roadmap-pakistan) | Web developer roadmap for Pakistan with free resources | [Live ↗](https://asimcreative.github.io/web-dev-roadmap-pakistan/) |
-| [**web-dev-skills**](https://github.com/asimcreative/web-dev-skills) | 410 agent skills for web devs: Laravel, WordPress, Shopify, SEO | [Live ↗](https://asimcreative.github.io/web-dev-skills/) |
 | [**wordpress-developer-handbook**](https://github.com/asimcreative/wordpress-developer-handbook) | Practical WordPress developer handbook: hooks, blocks, REST API |  |
+
+</details>
+
+<details>
+<summary><b>🤖 Agent skills</b> (11)</summary>
+
+| Project | What it does | Demo |
+|---|---|---|
+| [**bookkeeping-skills**](https://github.com/asimcreative/bookkeeping-skills) | Agent skills for bookkeeping, bank reconciliation and month-end close | [Live ↗](https://asimcreative.github.io/bookkeeping-skills/) |
+| [**data-analysis-skills**](https://github.com/asimcreative/data-analysis-skills) | Agent skills for data analysis: frame, clean, explore, test and report | [Live ↗](https://asimcreative.github.io/data-analysis-skills/) |
+| [**financial-modeling-skills**](https://github.com/asimcreative/financial-modeling-skills) | Agent skills for three-statement models, scenarios and model review | [Live ↗](https://asimcreative.github.io/financial-modeling-skills/) |
+| [**freelancing-skills**](https://github.com/asimcreative/freelancing-skills) | Agent skills for freelance proposals, pricing, scope and clients | [Live ↗](https://asimcreative.github.io/freelancing-skills/) |
+| [**invoicing-skills**](https://github.com/asimcreative/invoicing-skills) | Agent skills for invoices, payment terms, reminders and receivables | [Live ↗](https://asimcreative.github.io/invoicing-skills/) |
+| [**local-seo-skills**](https://github.com/asimcreative/local-seo-skills) | Agent skills for local SEO: profiles, citations, reviews and map ranks | [Live ↗](https://asimcreative.github.io/local-seo-skills/) |
+| [**personal-finance-skills**](https://github.com/asimcreative/personal-finance-skills) | Agent skills for budgets, emergency funds, debt payoff and savings | [Live ↗](https://asimcreative.github.io/personal-finance-skills/) |
+| [**seo-skills**](https://github.com/asimcreative/seo-skills) | Agent skills for keyword research, on-page SEO and Search Console | [Live ↗](https://asimcreative.github.io/seo-skills/) |
+| [**trading-skills**](https://github.com/asimcreative/trading-skills) | Agent skills for trading practice: charts, backtests, risk, journals | [Live ↗](https://asimcreative.github.io/trading-skills/) |
+| [**urdu-content-skills**](https://github.com/asimcreative/urdu-content-skills) | Agent skills for writing, translating and proofreading Urdu content | [Live ↗](https://asimcreative.github.io/urdu-content-skills/) |
+| [**web-dev-skills**](https://github.com/asimcreative/web-dev-skills) | 410 agent skills for web devs: Laravel, WordPress, Shopify, SEO | [Live ↗](https://asimcreative.github.io/web-dev-skills/) |
 
 </details>
 
