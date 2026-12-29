@@ -19,6 +19,17 @@ Today I lead the Pakistan engineering team at [SifuTutor](https://sifututor.my/)
 
 I care about systems the next developer can maintain: tests, clear boundaries and boring deploys.
 
+## 🤖 Free agent skills
+
+I write open-source agent skills: plain `SKILL.md` files that teach an AI agent one real job step by step, in the open Agent Skills format (Claude Code, Codex, Cursor and others). There are collections for trading, SEO, freelancing, bookkeeping, data analysis, Urdu content, web development and more, with new collections published every day.
+
+<p>
+  <a href="https://asimcreative.github.io/skills/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fasimcreative.github.io%2Fskills%2Fstats.json&query=%24.total&label=agent%20skills&color=0c6b4e&style=flat-square" alt="Agent skills count" /></a>
+  <a href="https://asimcreative.github.io/skills/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fasimcreative.github.io%2Fskills%2Fstats.json&query=%24.collections&label=collections&color=00a67d&style=flat-square" alt="Skill collections count" /></a>
+</p>
+
+**[Search every skill in one list](https://asimcreative.github.io/skills/)** · [web-dev-skills](https://github.com/asimcreative/web-dev-skills) · [trading-skills](https://github.com/asimcreative/trading-skills) · [seo-skills](https://github.com/asimcreative/seo-skills) · [urdu-content-skills](https://github.com/asimcreative/urdu-content-skills)
+
 ## 🧩 Featured work
 
 <table>
