@@ -88,7 +88,7 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 <!-- OSS:START -->
 ## 🌱 Open source
 
-175 free packages, plugins, tools, templates and guides. A few to start with:
+180 free packages, plugins, tools, templates and guides. A few to start with:
 
 | Project | What it is |
 |---|---|
@@ -334,17 +334,22 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 </details>
 
 <details>
-<summary><b>🏪 Business app demos</b> (10)</summary>
+<summary><b>🏪 Business app demos</b> (15)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
 | [**bakery-preorder-board**](https://github.com/asimcreative/bakery-preorder-board) | Bakery pre-order system: cake orders, pickup slots, bake list by day | [Live ↗](https://asimcreative.github.io/bakery-preorder-board/) |
 | [**cafe-loyalty-card**](https://github.com/asimcreative/cafe-loyalty-card) | Digital stamp card for cafes: stamp by phone, free items, regulars | [Live ↗](https://asimcreative.github.io/cafe-loyalty-card/) |
 | [**catering-quote-builder**](https://github.com/asimcreative/catering-quote-builder) | Catering quote maker: per head menu prices, charges, printable quotes | [Live ↗](https://asimcreative.github.io/catering-quote-builder/) |
+| [**clinic-token-queue**](https://github.com/asimcreative/clinic-token-queue) | Clinic token queue system: phone tokens, TV display, doctor call next | [Live ↗](https://asimcreative.github.io/clinic-token-queue/) |
 | [**cloud-kitchen-order-board**](https://github.com/asimcreative/cloud-kitchen-order-board) | Order board for cloud kitchens: many brands, prep timers, late alerts | [Live ↗](https://asimcreative.github.io/cloud-kitchen-order-board/) |
+| [**dental-appointment-book**](https://github.com/asimcreative/dental-appointment-book) | Dental clinic appointment calendar, patient history and reminders | [Live ↗](https://asimcreative.github.io/dental-appointment-book/) |
 | [**food-delivery-dispatch**](https://github.com/asimcreative/food-delivery-dispatch) | Restaurant delivery dispatch: assign riders, track orders and times | [Live ↗](https://asimcreative.github.io/food-delivery-dispatch/) |
+| [**gym-membership-desk**](https://github.com/asimcreative/gym-membership-desk) | Gym membership software: members, door check-in, renewals, income | [Live ↗](https://asimcreative.github.io/gym-membership-desk/) |
 | [**hotel-front-desk**](https://github.com/asimcreative/hotel-front-desk) | Hotel front desk: room grid, check-in, check-out, folio, housekeeping | [Live ↗](https://asimcreative.github.io/hotel-front-desk/) |
 | [**juice-bar-counter**](https://github.com/asimcreative/juice-bar-counter) | Juice bar POS: big drink buttons, pickup tokens, calling screen, sales | [Live ↗](https://asimcreative.github.io/juice-bar-counter/) |
+| [**pharmacy-expiry-tracker**](https://github.com/asimcreative/pharmacy-expiry-tracker) | Medicine expiry tracker for pharmacies: batches, alerts, low stock | [Live ↗](https://asimcreative.github.io/pharmacy-expiry-tracker/) |
+| [**physio-session-tracker**](https://github.com/asimcreative/physio-session-tracker) | Physiotherapy session package tracker: sessions left, notes, exercises | [Live ↗](https://asimcreative.github.io/physio-session-tracker/) |
 | [**restaurant-qr-ordering**](https://github.com/asimcreative/restaurant-qr-ordering) | QR code table ordering for restaurants: menu, kitchen display, sales | [Live ↗](https://asimcreative.github.io/restaurant-qr-ordering/) |
 | [**table-reservation-book**](https://github.com/asimcreative/table-reservation-book) | Restaurant table booking: online reservations, host day view, no-shows | [Live ↗](https://asimcreative.github.io/table-reservation-book/) |
 | [**tiffin-service-manager**](https://github.com/asimcreative/tiffin-service-manager) | Tiffin and meal subscription manager: cooking count, routes, bills | [Live ↗](https://asimcreative.github.io/tiffin-service-manager/) |
