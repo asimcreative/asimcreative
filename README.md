@@ -88,7 +88,7 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 <!-- OSS:START -->
 ## 🌱 Open source
 
-220 free packages, plugins, tools, templates and guides. A few to start with:
+225 free packages, plugins, tools, templates and guides. A few to start with:
 
 | Project | What it is |
 |---|---|
@@ -364,7 +364,7 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 </details>
 
 <details>
-<summary><b>🏪 Business app demos</b> (25)</summary>
+<summary><b>🏪 Business app demos</b> (30)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
@@ -374,8 +374,10 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**catering-quote-builder**](https://github.com/asimcreative/catering-quote-builder) | Catering quote maker: per head menu prices, charges, printable quotes | [Live ↗](https://asimcreative.github.io/catering-quote-builder/) |
 | [**clinic-token-queue**](https://github.com/asimcreative/clinic-token-queue) | Clinic token queue system: phone tokens, TV display, doctor call next | [Live ↗](https://asimcreative.github.io/clinic-token-queue/) |
 | [**cloud-kitchen-order-board**](https://github.com/asimcreative/cloud-kitchen-order-board) | Order board for cloud kitchens: many brands, prep timers, late alerts | [Live ↗](https://asimcreative.github.io/cloud-kitchen-order-board/) |
+| [**cod-order-risk-checker**](https://github.com/asimcreative/cod-order-risk-checker) | Spot risky COD orders before shipping: tunable rules, call list, CSV | [Live ↗](https://asimcreative.github.io/cod-order-risk-checker/) |
 | [**dental-appointment-book**](https://github.com/asimcreative/dental-appointment-book) | Dental clinic appointment calendar, patient history and reminders | [Live ↗](https://asimcreative.github.io/dental-appointment-book/) |
 | [**food-delivery-dispatch**](https://github.com/asimcreative/food-delivery-dispatch) | Restaurant delivery dispatch: assign riders, track orders and times | [Live ↗](https://asimcreative.github.io/food-delivery-dispatch/) |
+| [**gold-price-calculator**](https://github.com/asimcreative/gold-price-calculator) | Gold price calculator for jewellers: rate, purity, making, estimates | [Live ↗](https://asimcreative.github.io/gold-price-calculator/) |
 | [**gym-membership-desk**](https://github.com/asimcreative/gym-membership-desk) | Gym membership software: members, door check-in, renewals, income | [Live ↗](https://asimcreative.github.io/gym-membership-desk/) |
 | [**hardware-quote-maker**](https://github.com/asimcreative/hardware-quote-maker) | Hardware store quotation maker: items, rates, print, quote to order | [Live ↗](https://asimcreative.github.io/hardware-quote-maker/) |
 | [**hotel-front-desk**](https://github.com/asimcreative/hotel-front-desk) | Hotel front desk: room grid, check-in, check-out, folio, housekeeping | [Live ↗](https://asimcreative.github.io/hotel-front-desk/) |
@@ -384,15 +386,18 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**laundry-order-tracker**](https://github.com/asimcreative/laundry-order-tracker) | Laundry and dry cleaning order tracker: tags, status board, pickup | [Live ↗](https://asimcreative.github.io/laundry-order-tracker/) |
 | [**mobile-repair-tracker**](https://github.com/asimcreative/mobile-repair-tracker) | Phone repair shop job cards, estimates, bench board and status page | [Live ↗](https://asimcreative.github.io/mobile-repair-tracker/) |
 | [**optical-shop-orders**](https://github.com/asimcreative/optical-shop-orders) | Optical shop order system: prescriptions, frames, lenses, lab status | [Live ↗](https://asimcreative.github.io/optical-shop-orders/) |
+| [**order-tracking-page**](https://github.com/asimcreative/order-tracking-page) | Order tracking page for online shops: status timeline and admin screen | [Live ↗](https://asimcreative.github.io/order-tracking-page/) |
 | [**pharmacy-expiry-tracker**](https://github.com/asimcreative/pharmacy-expiry-tracker) | Medicine expiry tracker for pharmacies: batches, alerts, low stock | [Live ↗](https://asimcreative.github.io/pharmacy-expiry-tracker/) |
 | [**physio-session-tracker**](https://github.com/asimcreative/physio-session-tracker) | Physiotherapy session package tracker: sessions left, notes, exercises | [Live ↗](https://asimcreative.github.io/physio-session-tracker/) |
 | [**restaurant-qr-ordering**](https://github.com/asimcreative/restaurant-qr-ordering) | QR code table ordering for restaurants: menu, kitchen display, sales | [Live ↗](https://asimcreative.github.io/restaurant-qr-ordering/) |
 | [**retail-pos-counter**](https://github.com/asimcreative/retail-pos-counter) | Point of sale for small shops: barcode scan, change, receipts, reports | [Live ↗](https://asimcreative.github.io/retail-pos-counter/) |
+| [**school-booklist-shop**](https://github.com/asimcreative/school-booklist-shop) | School book list app for bookshops: class sets, missing items, sales | [Live ↗](https://asimcreative.github.io/school-booklist-shop/) |
 | [**table-reservation-book**](https://github.com/asimcreative/table-reservation-book) | Restaurant table booking: online reservations, host day view, no-shows | [Live ↗](https://asimcreative.github.io/table-reservation-book/) |
 | [**tailor-order-book**](https://github.com/asimcreative/tailor-order-book) | Tailor shop order book: customer measurements, suit orders, delivery | [Live ↗](https://asimcreative.github.io/tailor-order-book/) |
 | [**tiffin-service-manager**](https://github.com/asimcreative/tiffin-service-manager) | Tiffin and meal subscription manager: cooking count, routes, bills | [Live ↗](https://asimcreative.github.io/tiffin-service-manager/) |
 | [**udhaar-khata-book**](https://github.com/asimcreative/udhaar-khata-book) | Udhaar khata for shops: customer credit, payments, balances, reminders | [Live ↗](https://asimcreative.github.io/udhaar-khata-book/) |
 | [**vaccination-reminder-card**](https://github.com/asimcreative/vaccination-reminder-card) | Child vaccination card: due and overdue doses, reminders, printing | [Live ↗](https://asimcreative.github.io/vaccination-reminder-card/) |
+| [**warranty-card-tracker**](https://github.com/asimcreative/warranty-card-tracker) | Warranty tracker for electronics shops: serial lookup, cards, claims | [Live ↗](https://asimcreative.github.io/warranty-card-tracker/) |
 
 </details>
 
