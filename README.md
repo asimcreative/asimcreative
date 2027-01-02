@@ -88,7 +88,7 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 <!-- OSS:START -->
 ## 🌱 Open source
 
-210 free packages, plugins, tools, templates and guides. A few to start with:
+220 free packages, plugins, tools, templates and guides. A few to start with:
 
 | Project | What it is |
 |---|---|
@@ -284,10 +284,11 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 </details>
 
 <details>
-<summary><b>🤖 Agent skills</b> (62)</summary>
+<summary><b>🤖 Agent skills</b> (72)</summary>
 
 | Project | What it does | Demo |
 |---|---|---|
+| [**academic-writing-skills**](https://github.com/asimcreative/academic-writing-skills) | Academic writing agent skills: research papers, theses, peer review | [Live ↗](https://asimcreative.github.io/academic-writing-skills/) |
 | [**agent-skills**](https://github.com/asimcreative/agent-skills) | One Claude Code plugin marketplace for every free agent skill set | [Live ↗](https://asimcreative.github.io/agent-skills/) |
 | [**answer-engine-skills**](https://github.com/asimcreative/answer-engine-skills) | Answer engine optimization (AEO) agent skills: get cited in AI search | [Live ↗](https://asimcreative.github.io/answer-engine-skills/) |
 | [**blog-writing-skills**](https://github.com/asimcreative/blog-writing-skills) | Blog writing agent skills: outline, draft, edit and update blog posts | [Live ↗](https://asimcreative.github.io/blog-writing-skills/) |
@@ -305,8 +306,10 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**data-analysis-skills**](https://github.com/asimcreative/data-analysis-skills) | Data analysis agent skills: data cleaning, EDA, stats tests, A/B tests | [Live ↗](https://asimcreative.github.io/data-analysis-skills/) |
 | [**dropshipping-skills**](https://github.com/asimcreative/dropshipping-skills) | Dropshipping agent skills: suppliers, product research, ROAS, shipping | [Live ↗](https://asimcreative.github.io/dropshipping-skills/) |
 | [**ecommerce-skills**](https://github.com/asimcreative/ecommerce-skills) | Ecommerce agent skills for online stores: checkout, shipping, returns | [Live ↗](https://asimcreative.github.io/ecommerce-skills/) |
+| [**editing-proofreading-skills**](https://github.com/asimcreative/editing-proofreading-skills) | Editing and proofreading agent skills: copyedit, line edit, proofread | [Live ↗](https://asimcreative.github.io/editing-proofreading-skills/) |
 | [**email-marketing-skills**](https://github.com/asimcreative/email-marketing-skills) | Email marketing agent skills: deliverability, newsletters, sequences | [Live ↗](https://asimcreative.github.io/email-marketing-skills/) |
 | [**event-planning-skills**](https://github.com/asimcreative/event-planning-skills) | Event planning agent skills: budget, venue, run sheet, RSVP, checklist | [Live ↗](https://asimcreative.github.io/event-planning-skills/) |
+| [**fact-checking-skills**](https://github.com/asimcreative/fact-checking-skills) | Fact-checking agent skills to verify claims, photos, videos and quotes | [Live ↗](https://asimcreative.github.io/fact-checking-skills/) |
 | [**financial-modeling-skills**](https://github.com/asimcreative/financial-modeling-skills) | Financial modeling agent skills: three-statement, DCF and cash flow | [Live ↗](https://asimcreative.github.io/financial-modeling-skills/) |
 | [**forex-trading-skills**](https://github.com/asimcreative/forex-trading-skills) | Forex trading agent skills: pip value, lot size, margin, swap, news | [Live ↗](https://asimcreative.github.io/forex-trading-skills/) |
 | [**freelancing-skills**](https://github.com/asimcreative/freelancing-skills) | Freelance agent skills: proposals, rates, quotes, contracts, invoices | [Live ↗](https://asimcreative.github.io/freelancing-skills/) |
@@ -320,12 +323,14 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**marketing-analytics-skills**](https://github.com/asimcreative/marketing-analytics-skills) | Marketing analytics agent skills: UTM, tracking, attribution, A/B test | [Live ↗](https://asimcreative.github.io/marketing-analytics-skills/) |
 | [**marketplace-seller-skills**](https://github.com/asimcreative/marketplace-seller-skills) | Marketplace seller agent skills: fees, ACOS, account health, appeals | [Live ↗](https://asimcreative.github.io/marketplace-seller-skills/) |
 | [**meeting-skills**](https://github.com/asimcreative/meeting-skills) | Meeting skills for AI agents: agendas, minutes, facilitation, actions | [Live ↗](https://asimcreative.github.io/meeting-skills/) |
+| [**newsletter-skills**](https://github.com/asimcreative/newsletter-skills) | Newsletter agent skills: start, write, grow and track an email list | [Live ↗](https://asimcreative.github.io/newsletter-skills/) |
 | [**nonprofit-skills**](https://github.com/asimcreative/nonprofit-skills) | Nonprofit agent skills: grant writing, fundraising, donors, volunteers | [Live ↗](https://asimcreative.github.io/nonprofit-skills/) |
 | [**operations-skills**](https://github.com/asimcreative/operations-skills) | Operations management agent skills: SOPs, checklists, process maps | [Live ↗](https://asimcreative.github.io/operations-skills/) |
 | [**options-learning-skills**](https://github.com/asimcreative/options-learning-skills) | Learn options trading: free agent skills on calls, puts and the Greeks | [Live ↗](https://asimcreative.github.io/options-learning-skills/) |
 | [**paid-ads-skills**](https://github.com/asimcreative/paid-ads-skills) | PPC and paid ads agent skills for Google Ads, Meta ads and tracking | [Live ↗](https://asimcreative.github.io/paid-ads-skills/) |
 | [**personal-branding-skills**](https://github.com/asimcreative/personal-branding-skills) | Personal branding agent skills: LinkedIn, bio, content plan, portfolio | [Live ↗](https://asimcreative.github.io/personal-branding-skills/) |
 | [**personal-finance-skills**](https://github.com/asimcreative/personal-finance-skills) | Personal finance agent skills: budget, debt payoff, emergency fund | [Live ↗](https://asimcreative.github.io/personal-finance-skills/) |
+| [**podcast-skills**](https://github.com/asimcreative/podcast-skills) | Podcast agent skills: guests, interview questions, show notes, growth | [Live ↗](https://asimcreative.github.io/podcast-skills/) |
 | [**product-launch-skills**](https://github.com/asimcreative/product-launch-skills) | Product launch agent skills: launch plan, waitlist, launch day, review | [Live ↗](https://asimcreative.github.io/product-launch-skills/) |
 | [**product-listing-skills**](https://github.com/asimcreative/product-listing-skills) | Product listing optimization agent skills: titles, keywords, images | [Live ↗](https://asimcreative.github.io/product-listing-skills/) |
 | [**product-management-skills**](https://github.com/asimcreative/product-management-skills) | Product management agent skills: PRD, roadmap, RICE, user stories | [Live ↗](https://asimcreative.github.io/product-management-skills/) |
@@ -334,12 +339,16 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**project-management-skills**](https://github.com/asimcreative/project-management-skills) | Project management agent skills: WBS, critical path, risk, EVM, RACI | [Live ↗](https://asimcreative.github.io/project-management-skills/) |
 | [**public-speaking-skills**](https://github.com/asimcreative/public-speaking-skills) | Public speaking agent skills: presentations, slides, speeches, nerves | [Live ↗](https://asimcreative.github.io/public-speaking-skills/) |
 | [**real-estate-skills**](https://github.com/asimcreative/real-estate-skills) | Real estate agent skills: listings, CMA comps, rentals, home buying | [Live ↗](https://asimcreative.github.io/real-estate-skills/) |
+| [**research-skills**](https://github.com/asimcreative/research-skills) | Research and fact-checking agent skills: sources, citations, notes | [Live ↗](https://asimcreative.github.io/research-skills/) |
 | [**restaurant-business-skills**](https://github.com/asimcreative/restaurant-business-skills) | Restaurant management agent skills: food cost, menu pricing, rotas | [Live ↗](https://asimcreative.github.io/restaurant-business-skills/) |
 | [**retail-store-skills**](https://github.com/asimcreative/retail-store-skills) | Retail store management agent skills: stocktake, pricing, rotas, tills | [Live ↗](https://asimcreative.github.io/retail-store-skills/) |
 | [**sales-skills**](https://github.com/asimcreative/sales-skills) | Sales agent skills: discovery calls, MEDDICC, demos, cold email | [Live ↗](https://asimcreative.github.io/sales-skills/) |
+| [**scriptwriting-skills**](https://github.com/asimcreative/scriptwriting-skills) | Scriptwriting agent skills: video, YouTube, podcast and radio scripts | [Live ↗](https://asimcreative.github.io/scriptwriting-skills/) |
 | [**seo-skills**](https://github.com/asimcreative/seo-skills) | Free SEO agent skills: keyword research, on-page SEO, Search Console | [Live ↗](https://asimcreative.github.io/seo-skills/) |
 | [**small-business-skills**](https://github.com/asimcreative/small-business-skills) | Small business agent skills: pricing, cash flow, invoices, stock, KPIs | [Live ↗](https://asimcreative.github.io/small-business-skills/) |
 | [**social-media-skills**](https://github.com/asimcreative/social-media-skills) | Social media marketing agent skills: content calendar, captions, hooks | [Live ↗](https://asimcreative.github.io/social-media-skills/) |
+| [**spreadsheet-skills**](https://github.com/asimcreative/spreadsheet-skills) | Excel and Google Sheets agent skills: formulas, lookups, pivots, fixes | [Live ↗](https://asimcreative.github.io/spreadsheet-skills/) |
+| [**sql-analytics-skills**](https://github.com/asimcreative/sql-analytics-skills) | SQL analytics agent skills: cohorts, funnels, window functions, joins | [Live ↗](https://asimcreative.github.io/sql-analytics-skills/) |
 | [**startup-finance-skills**](https://github.com/asimcreative/startup-finance-skills) | Startup finance agent skills: runway, burn rate, cap table, SAFE, CAC | [Live ↗](https://asimcreative.github.io/startup-finance-skills/) |
 | [**stock-research-skills**](https://github.com/asimcreative/stock-research-skills) | Stock research agent skills: fundamental analysis, ratios, DCF, 10-K | [Live ↗](https://asimcreative.github.io/stock-research-skills/) |
 | [**supply-chain-skills**](https://github.com/asimcreative/supply-chain-skills) | Supply chain and procurement agent skills: suppliers, POs, inventory | [Live ↗](https://asimcreative.github.io/supply-chain-skills/) |
@@ -347,6 +356,7 @@ I write open-source agent skills: plain `SKILL.md` files that teach an AI agent 
 | [**tech-interview-skills**](https://github.com/asimcreative/tech-interview-skills) | Coding interview prep agent skills: DSA patterns, Big O, system design | [Live ↗](https://asimcreative.github.io/tech-interview-skills/) |
 | [**technical-writing-skills**](https://github.com/asimcreative/technical-writing-skills) | Technical writing agent skills for READMEs, API docs and release notes | [Live ↗](https://asimcreative.github.io/technical-writing-skills/) |
 | [**trading-skills**](https://github.com/asimcreative/trading-skills) | Trading agent skills: position sizing, risk, backtests, trade journal | [Live ↗](https://asimcreative.github.io/trading-skills/) |
+| [**translation-skills**](https://github.com/asimcreative/translation-skills) | Free translation and localization agent skills: glossary, QA, MTPE | [Live ↗](https://asimcreative.github.io/translation-skills/) |
 | [**urdu-content-skills**](https://github.com/asimcreative/urdu-content-skills) | Urdu content writing and translation agent skills, with Roman Urdu | [Live ↗](https://asimcreative.github.io/urdu-content-skills/) |
 | [**video-marketing-skills**](https://github.com/asimcreative/video-marketing-skills) | Video marketing agent skills for Reels, TikTok and YouTube Shorts | [Live ↗](https://asimcreative.github.io/video-marketing-skills/) |
 | [**web-dev-skills**](https://github.com/asimcreative/web-dev-skills) | 410 agent skills for web devs: Laravel, WordPress, Shopify, SEO | [Live ↗](https://asimcreative.github.io/web-dev-skills/) |
